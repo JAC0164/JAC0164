@@ -2,6 +2,7 @@
 
 **Fullstack & mobile developer — Flutter · NestJS · Next.js · Supabase.**
 I build and ship production apps end to end: mobile app, backend, payments, deployment. I also make multiplayer games with Godot.
+3 years of experience: freelance since 2025, previously SoftValley Labs, Quality Center and an internship at Sonatel's Digital Factory. Trained at Sonatel Academy.
 
 📍 Dakar, Senegal · 🕐 GMT (UTC+0), full overlap with UK and EU working hours
 
