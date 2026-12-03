@@ -41,7 +41,6 @@ Godot 4 editor plugin to paint low-poly 3D terrain by hand or generate it from a
 `Godot 4` `GDScript` `Editor tooling`
 
 ### Also built (private / client work)
-- An order, delivery and invoicing app for a food distribution company (Flutter, Supabase).
 - Back-office dashboards and APIs for several Senegalese businesses (NestJS, Laravel, Next.js).
 - A reusable Godot toolkit shared across my games: auth, networking, ads, notifications, analytics.
 
