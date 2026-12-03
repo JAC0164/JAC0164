@@ -23,7 +23,7 @@ I build and ship production apps end to end: mobile app, backend, payments, depl
 ### 🎲 [Ludo Senegal](https://play.google.com/store/apps/details?id=sn.galsengames.ludosenegal): live on Google Play
 Online ludo with local Senegalese rules, ranked and private matches, and an offline mode against AI. Android, Windows and web.
 **1K+ downloads · 4.6★ rating.**
-Same studio: **12 Pions** (traditional checkers, on Google Play) and **Baat Yi** (Wolof word game, in beta).
+First title of my studio Galsen Games. All games: [galsengames.com](https://www.galsengames.com).
 `Godot` `Supabase` `Docker` `Kubernetes`
 
 <img src="assets/games.png" width="520" alt="Ludo Senegal, 12 Pions and Baat Yi gameplay" />
