@@ -1,129 +1,63 @@
-# 👋 Hi there, I'm Jules Jaques Girelle Coly!
+# Jules Jacques Girelle Coly
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;DevOps+%26+Cloud+Automation;Unity+%26+Godot+Game+Dev;Laravel+%26+NestJS+Backend" alt="Typing SVG" />
-</p>
+**Fullstack & mobile developer — Flutter · NestJS · Next.js · Supabase.**
+I build and ship production apps end to end: mobile app, backend, payments, deployment. I also make multiplayer games with Godot.
 
----
+📍 Dakar, Senegal · 🕐 GMT (UTC+0), full overlap with UK and EU working hours
 
-### 🚀 About Me
-
-I am a passionate developer focused on building high-performance applications and engaging gaming experiences. I love exploring new technologies and pushing the boundaries of what's possible on the web and mobile.
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔭 Current Focus</h4>
-      <ul>
-        <li>Building with <b>React</b>, <b>Supabase</b>, <b>NestJS</b></li>
-        <li>Deploying on <b>Kubernetes</b> & <b>Cloud</b></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌱 Learning Path</h4>
-      <ul>
-        <li>Advanced <b>AI Agentic Coding</b></li>
-        <li>Distributed System Architectures</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jac0164"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jacoly164@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+> **Open to remote roles and freelance work.** → [jacoly164@gmail.com](mailto:jacoly164@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jac0164) · [Portfolio](https://jac0164.vercel.app/)
 
 ---
 
-### 🛠️ Tech Stack
+## What I bring
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><strong>Frontend</strong></td>
-    <td align="center" width="25%"><strong>Backend</strong></td>
-    <td align="center" width="25%"><strong>Mobile / Game</strong></td>
-    <td align="center" width="25%"><strong>DevOps / Tools</strong></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB" /><br/>
-      <img src="https://img.shields.io/badge/next.js-%23000000.svg?style=flat-square&logo=nextdotjs&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat-square&logo=vuedotjs&logoColor=%234FC08D" /><br/>
-      <img src="https://img.shields.io/badge/typescript-%23007acc.svg?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=flat-square&logo=nestjs&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat-square&logo=laravel&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/postgresql-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/flutter-%2302569B.svg?style=flat-square&logo=flutter&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/godot-%23478cbf.svg?style=flat-square&logo=godot-engine&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/unity-%23000000.svg?style=flat-square&logo=unity&logoColor=white" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase" />
-    </td>
-  </tr>
-</table>
+- **Product apps from zero to store.** Flutter mobile apps with a NestJS or Supabase backend, shipped to real users.
+- **African payments.** Wave and Orange Money integrations for marketplaces and invoicing.
+- **Real-time multiplayer.** Online matchmaking, ranked games and offline AI in Godot, backed by Supabase.
+- **Deployment.** Docker, Kubernetes and CI/CD pipelines for my own products.
 
 ---
 
-### 🚀 Featured Projects
+## Featured work
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://play.google.com/store/apps/details?id=sn.galsengames.ludosenegal"><strong>Ludo Sénégal</strong></a><br/>
-      <img src="assets/ludo_senegal.png" width="100%" alt="Ludo Sénégal" />
-    </td>
-     <td width="50%" align="center">
-      <a href="https://marketifly.smartdevafrica.com/"><strong>Marketifly</strong></a><br/>
-      <img src="assets/marketifly.png" width="100%" alt="Marketifly" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://www.facture-plus.com"><strong>Facture Plus — Intelligent Invoicing</strong></a><br/>
-      <img src="assets/facture_plus.png" width="80%" alt="Facture Plus" />
-    </td>
-  </tr>
-</table>
+### 🎲 [Ludo Senegal](https://play.google.com/store/apps/details?id=sn.galsengames.ludosenegal): live on Google Play
+Online ludo with local Senegalese rules, ranked and private matches, and an offline mode against AI. Android, Windows and web.
+**1K+ downloads · 4.6★ rating.**
+`Godot` `Supabase` `Docker` `Kubernetes`
 
----
+<img src="assets/ludo_senegal.png" width="600" alt="Ludo Senegal" />
 
-### 📊 Performance & Activity
+### 🧾 [Facture+](https://www.facture-plus.com): smart invoicing for small businesses
+Creates invoices and quotes from a photo or a voice note. Built for merchants who run their business from their phone.
+`Flutter` `Supabase`
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=JAC0164&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JAC0164&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=JAC0164&theme=tokyonight&hide_border=true" width="100%" />
-    </td>
-  </tr>
-</table>
+<img src="assets/facture_plus.png" width="600" alt="Facture+" />
+
+### 🛒 [Marketifly](https://marketifly.smartdevafrica.com/): mobile marketplace
+Lets Senegalese sellers open a shop and get paid by mobile money (Wave, Orange Money).
+`Flutter` `Supabase` `Wave` `Orange Money`
+
+<img src="assets/marketifly.png" width="600" alt="Marketifly" />
+
+### ⛰️ [godot-3d-terrain-builder](https://github.com/JAC0164/godot-3d-terrain-builder): open source
+Godot 4 editor plugin to paint low-poly 3D terrain by hand or generate it from a seed or a pixel image. Roads, rivers, biomes, streamed maps, mobile-friendly output.
+`Godot 4` `GDScript` `Editor tooling`
+
+### Also built (private / client work)
+- An order, delivery and invoicing app for a food distribution company (Flutter, Supabase).
+- Back-office dashboards and APIs for several Senegalese businesses (NestJS, Laravel, Next.js).
+- A reusable Godot toolkit shared across my games: auth, networking, ads, notifications, analytics.
 
 ---
 
-### 🏆 Fun & Metrics
+## Tech
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/JAC0164/JAC0164/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</p>
+**Mobile:** Flutter, Dart, React Native
+**Frontend:** TypeScript, React, Next.js, Vue, Tailwind CSS
+**Backend:** NestJS, Node.js, Laravel, FastAPI, PostgreSQL, MongoDB, Supabase, Firebase
+**Games:** Godot (GDScript, C#), Unity, multiplayer networking
+**DevOps:** Docker, Kubernetes (k3s), GitHub Actions, Jenkins
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=JAC0164&color=f7df1e&style=flat-square&label=PROFILE+VIEWS" alt="Visitor Count" />
-</p>
+---
+
+<sub>🇫🇷 Je travaille aussi avec des entreprises au Sénégal et en Afrique de l'Ouest : applications mobiles, back-offices, paiements Wave / Orange Money. Contact : jacoly164@gmail.com</sub>
