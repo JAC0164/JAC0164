@@ -33,6 +33,8 @@ First title of my studio Galsen Games. All games: [galsengames.com](https://www.
 Creates invoices and quotes from a photo or a voice note. Built for merchants who run their business from their phone.
 `Flutter` `Supabase`
 
+<img src="assets/factureplus.png" width="520" alt="Facture+ mobile app: an invoice drafted from a voice note, and an invoice detail" />
+
 ### 🛒 [Marketifly](https://marketifly.smartdevafrica.com/): mobile marketplace
 Lets Senegalese sellers open a shop and get paid by mobile money (Wave, Orange Money).
 `Flutter` `Supabase` `Wave` `Orange Money`
