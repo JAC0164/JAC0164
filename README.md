@@ -20,24 +20,24 @@ I build and ship production apps end to end: mobile app, backend, payments, depl
 
 ## Featured work
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=sn.galsengames.ludosenegal"><img src="assets/ludo_senegal.png" width="260" alt="Ludo Senegal" /></a>
+  <a href="https://www.facture-plus.com"><img src="assets/facture_plus.png" width="260" alt="Facture+" /></a>
+  <a href="https://marketifly.smartdevafrica.com/"><img src="assets/marketifly.png" width="260" alt="Marketifly" /></a>
+</p>
+
 ### 🎲 [Ludo Senegal](https://play.google.com/store/apps/details?id=sn.galsengames.ludosenegal): live on Google Play
 Online ludo with local Senegalese rules, ranked and private matches, and an offline mode against AI. Android, Windows and web.
 **1K+ downloads · 4.6★ rating.**
 `Godot` `Supabase` `Docker` `Kubernetes`
 
-<img src="assets/ludo_senegal.png" width="600" alt="Ludo Senegal" />
-
 ### 🧾 [Facture+](https://www.facture-plus.com): smart invoicing for small businesses
 Creates invoices and quotes from a photo or a voice note. Built for merchants who run their business from their phone.
 `Flutter` `Supabase`
 
-<img src="assets/facture_plus.png" width="600" alt="Facture+" />
-
 ### 🛒 [Marketifly](https://marketifly.smartdevafrica.com/): mobile marketplace
 Lets Senegalese sellers open a shop and get paid by mobile money (Wave, Orange Money).
 `Flutter` `Supabase` `Wave` `Orange Money`
-
-<img src="assets/marketifly.png" width="600" alt="Marketifly" />
 
 ### ⛰️ [godot-3d-terrain-builder](https://github.com/JAC0164/godot-3d-terrain-builder): open source
 Godot 4 editor plugin to paint low-poly 3D terrain by hand or generate it from a seed or a pixel image. Roads, rivers, biomes, streamed maps, mobile-friendly output.
